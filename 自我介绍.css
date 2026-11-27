@@ -1,0 +1,271 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+body {
+    background-color: silver;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* 导航栏 */
+nav {
+    background-color: aliceblue;
+    position: fixed;
+    top: 70px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 20px;
+    box-shadow: 0 0 24px 6px rgba(255, 255, 255, 0.5);
+    z-index: 1;
+}
+nav li {
+    float: left;
+    padding: 15px 30px;
+    border-radius: 20px;
+    transition: background-color 0.5s ease;
+}
+nav li:hover {
+    background-color: #0E3B3A;
+
+    a {
+        color: white;
+    }
+}
+
+
+
+main section {
+    height: 700px;
+    width: 1400px;
+    background-color: #F5F5F7;
+    margin: 140px auto;
+    border-radius: 40px;
+    scroll-margin-top: 140px;
+    box-shadow: 0 0 24px 6px rgba(0, 0, 0, 0.5);
+}
+
+/* 首页 */
+.one {
+    position: relative;
+    background-image: url("./01-首页-背景.png");
+}
+
+.onebox_1 {
+    width: 500px;
+    height: 400px;
+    position: absolute;
+    bottom: 60px;
+    left: 120px;
+    font-size: 25px;
+    color: white;
+}
+
+.onebox_1 hr {
+    border: none;
+    height: 1px;
+    width: 100px;
+    background-color: white;
+}
+
+.onebox_2 {
+    position: absolute;
+    right: 120px;
+    bottom: 100px;
+    width: 500px;
+    height: 500px;
+    background-image: url("./首页.png");
+    background-size: cover;
+    border-radius: 20px;
+}
+
+/* 喜欢的视频 */
+.move {
+    position: relative;
+    background-image: url("./01-首页-背景.png");
+}
+
+.move video {
+    width: 700px;
+    height: auto;
+    position: absolute;
+    bottom: 100px;
+    left: 30px;
+    box-shadow: 0 0 30px 5px rgb(0, 0, 0);
+}
+
+.movebox_1 {
+    position: absolute;
+    top: 40px;
+    left: 80px;
+    width: 300px;
+}
+.movebox_1 h2{
+    color: white;
+    font-size: 60px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.movebox_1 hr{
+    border: none;
+    height: 3px;
+    margin-top: 20px;
+    background-color: #C9A96E;
+}
+
+.movebox_2{
+    position: absolute;
+    right: 60px;
+    bottom: 100px;
+    width: 500px;
+    height: 350px;
+    color: #a3c0d4;
+    background-color: rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    padding: 20px;
+}
+.movebox_2 h2{
+    color: white;
+    margin-bottom: 20px;
+}
+
+
+
+
+/* 音乐 */
+
+.music {
+    width: 800px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background-image: url("./03-喜欢的音乐-背景.png");
+}
+
+.musicbox_1 {
+    width: 340px;
+    height: 340px;
+    background-color: rgb(0, 0, 0);
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    left: 50px;
+    border-radius: 100%;
+
+}
+
+.musicbox_1 div {
+    width: 300px;
+    height: 300px;
+    background-image: url("./音乐图标-透明底.png");
+    background-position: center;
+    border-radius: 100%;
+}
+
+.musicbox_2{
+    position: absolute;
+    color: white;
+    text-align: center;
+    top: 250px;
+    right: 100px;
+    text-align: center;
+}
+
+
+.musicbox_2 h2 {
+    font-size: 50px;
+}
+.music audio {
+    position: absolute;
+    top: 400px;
+    right: 45px;
+
+}
+
+
+.musicbox_1 div{
+    animation: music 8s linear 0s infinite;
+}
+
+
+@keyframes music {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* 照片 */
+.love {
+    display: flex;
+    align-items: center;
+    background-image: url("./04-喜欢的照片和兴趣爱好-背景.png");
+}
+
+.love div {
+    margin: 40px;
+    width: 400px;
+    height: 600px;
+    border-radius: 40px;
+    transition: transform 2s ease;
+    transition: background-image 2s ease;
+
+}
+.love div:nth-child(1){
+    background-image: url("./1.jpg");
+    background-position: center;
+}
+.love div:nth-child(2){
+    background-image: url("./2.jpg");
+    background-position: center;
+}
+.love div:nth-child(3){
+    background-image: url("./3.jpg");
+    background-position: center;
+}
+.love div:nth-child(1):hover{
+    transform: scale(1.1);
+    background-image: url("./想.png");
+}
+.love div:nth-child(2):hover{
+    transform: scale(1.1);
+    background-image: url("./你.png");
+}
+.love div:nth-child(3):hover{
+    transform: scale(1.1);
+    background-image: url("./了.png");
+}
+
+
+
+
+
+
+
+
+
+
+footer {
+    width: 200px;
+    height: 100px;
+    position: absolute;
+    right: 80px;
+    color: white;
+    text-shadow: 0 0 10px rgb(0, 0, 0);
+}
